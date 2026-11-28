@@ -1,0 +1,19 @@
+# release-sms-suppression
+
+> Typed Python release SMS decisions that honor developer opt-outs and suppression.
+
+## What this repository proves
+
+User outcome: A typed release notification policy that can be tested before any transport call.
+Use case: developer-tools-sms
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai_sms_batch_send`
+
+Infrai capabilities used: sms.batch.send
+Runnable entry points: `scripts/demo.py`
+Verification sources: `tests/test_devtools_sms.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt

@@ -1,0 +1,8 @@
+[project]
+name = "release-sms-suppression"
+version = "0.1.0"
+description = "A typed Python release SMS decision boundary for opt-outs and suppression."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
